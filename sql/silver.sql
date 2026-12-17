@@ -1,0 +1,11 @@
+-- Silver layer (reference; built by transformations.build_silver).
+-- Typed, deduplicated, conformed tables plus SCD Type 2 dimensions:
+--   dim_product_scd2(product_sk, sku, ..., valid_from, valid_to, is_current)
+--   dim_store_scd2(store_sk, store_id, ..., valid_from, valid_to, is_current)
+--   silver_promotions, silver_basket_lines (deduped on line_id),
+--   silver_returns, silver_inventory_snapshots, silver_competitor_prices.
+--
+-- SCD2 validity windows are contiguous and non-overlapping (DQ gate
+-- scd2_no_overlap). Example point-in-time lookup:
+-- SELECT * FROM dim_product_scd2
+-- WHERE sku = 'SKU-0001' AND '2025-02-15' BETWEEN valid_from AND valid_to;

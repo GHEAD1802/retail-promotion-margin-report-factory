@@ -1,0 +1,10 @@
+-- Bronze layer (reference DDL; created by transformations.create_schema).
+-- One table per source; payload is the contract-validated record as JSON.
+-- row_hash lets any downstream number be traced to the exact landed payload.
+-- CREATE TABLE bronze_basket_lines (
+--     run_id TEXT, ingested_at TEXT, row_hash TEXT, payload TEXT);
+-- ... identical shape for: products, stores, product_versions,
+--     store_versions, promotions, returns, inventory_snapshots,
+--     competitor_prices.
+-- Plus metadata: pipeline_runs, lineage_edges, dq_results, quarantine,
+-- schema_drift_events, evidence_registry.

@@ -1,0 +1,20 @@
+-- dbt-STYLE MODEL — REFERENCE ONLY, NOT EXECUTED.
+-- This shows how the promo-performance logic would be expressed as a dbt
+-- model (with ref()/config) on a warehouse. The runnable pipeline computes
+-- the same measures in analytics.py against SQLite; no dbt dependency is
+-- claimed or required.
+--
+-- {{ config(materialized='table') }}
+-- with promo as (select * from {{ ref('silver_promotions') }}),
+--      lines as (select * from {{ ref('gold_fact_basket_line') }})
+-- select
+--     p.promo_id,
+--     p.sku,
+--     sum(case when l.sale_date between p.start_date and p.end_date
+--              then l.quantity end) as promo_units,
+--     sum(case when l.sale_date between date(p.start_date, '-14 days')
+--                                   and date(p.start_date, '-1 day')
+--              then l.quantity end) as baseline_units_14d
+-- from promo p
+-- join lines l on l.sku = p.sku
+-- group by p.promo_id, p.sku

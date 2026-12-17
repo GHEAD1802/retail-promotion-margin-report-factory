@@ -1,0 +1,17 @@
+-- Gold layer (reference; built by transformations.build_gold_facts and
+-- analytics.py). Facts join dimensions point-in-time (sale_date within the
+-- SCD2 validity window), never just to the current row.
+--
+-- Leakage classification (policy assumption: loyalty must not stack on a
+-- promotion):
+--   policy_expected = expected_unit_price                if promoted
+--                   = expected * (1 - loyalty_discount)  otherwise
+--   discount_stacking            promoted + loyalty>0 + charged < expected
+--   price_mismatch_undercharge   charged < policy_expected (unexplained)
+--   price_mismatch_overcharge    charged > policy_expected (tracked apart,
+--                                never netted against leakage)
+--   leakage_amount = MAX(policy_expected - charged, 0) * quantity
+--
+-- Analytics tables: gold_promo_performance (lift vs cannibalization),
+-- gold_margin_leakage_by_promo, gold_stockout_risk, gold_recommendations.
+-- KPI marts: see gold_marts.sql (executed).
