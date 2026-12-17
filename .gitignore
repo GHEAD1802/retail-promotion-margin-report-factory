@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.db
+*.sqlite
+*.sqlite3
+outputs/*
+!outputs/example/
+!outputs/example/**
+data/generated/
+.DS_Store
+.coverage
+htmlcov/

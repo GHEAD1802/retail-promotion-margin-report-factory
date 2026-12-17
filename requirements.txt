@@ -1,0 +1,6 @@
+# Core pipeline uses only the Python standard library (sqlite3, csv, json,
+# argparse, random, statistics). This file is intentionally dependency-free
+# so the project runs anywhere Python 3.11+ is available.
+# Optional examples in examples/ (Airflow / PySpark / dbt-style SQL) are
+# reference material only, are NOT executed by the core pipeline, and their
+# dependencies are deliberately not listed here.
