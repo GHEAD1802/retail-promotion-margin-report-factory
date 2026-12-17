@@ -1,0 +1,33 @@
+sku,product_name,category,subcategory,brand,base_price,unit_cost,popularity
+SKU-0001,Synthetic Pasta & Grains Item 1,Pantry,Pasta & Grains,Brand A,16.52,13.43,1.0426
+SKU-0002,Synthetic Milk Item 2,Dairy & Eggs,Milk,Brand B,6.74,4.19,2.1271
+SKU-0003,Synthetic Coffee & Tea Item 3,Beverages,Coffee & Tea,Brand C,22.46,17.89,1.4392
+SKU-0004,Synthetic Chips Item 4,Snacks,Chips,Store Brand,2.19,1.67,1.6645
+SKU-0005,Synthetic Frozen Meals Item 5,Frozen,Frozen Meals,Brand D,2.11,1.62,2.0547
+SKU-0006,Synthetic Cleaning Item 6,Household,Cleaning,Brand A,14.3,10.87,1.891
+SKU-0007,Synthetic Hair Care Item 7,Personal Care,Hair Care,Brand B,20.51,16.78,2.4757
+SKU-0008,Synthetic Bread Item 8,Bakery,Bread,Brand C,17.9,13.03,0.7198
+SKU-0009,Synthetic Canned Goods Item 9,Pantry,Canned Goods,Store Brand,23.98,17.48,0.5504
+SKU-0010,Synthetic Cheese Item 10,Dairy & Eggs,Cheese,Brand D,3.76,2.22,1.9301
+SKU-0011,Synthetic Juice Item 11,Beverages,Juice,Brand A,20.46,12.75,1.7478
+SKU-0012,Synthetic Nuts & Bars Item 12,Snacks,Nuts & Bars,Brand B,24.36,17.49,1.7905
+SKU-0013,Synthetic Ice Cream Item 13,Frozen,Ice Cream,Brand C,20.98,13.7,2.6266
+SKU-0014,Synthetic Paper Goods Item 14,Household,Paper Goods,Store Brand,15.06,9.48,0.4237
+SKU-0015,Synthetic Skin Care Item 15,Personal Care,Skin Care,Brand D,6.85,5.08,0.5154
+SKU-0016,Synthetic Pastries Item 16,Bakery,Pastries,Brand A,6.96,5.52,1.0505
+SKU-0017,Synthetic Sauces Item 17,Pantry,Sauces,Brand B,16.43,11.85,1.2995
+SKU-0018,Synthetic Yogurt Item 18,Dairy & Eggs,Yogurt,Brand C,6.41,4.79,2.829
+SKU-0019,Synthetic Soft Drinks Item 19,Beverages,Soft Drinks,Store Brand,16.72,10.96,0.7621
+SKU-0020,Synthetic Cookies Item 20,Snacks,Cookies,Brand D,18.62,14.45,1.3245
+SKU-0021,Synthetic Frozen Veg Item 21,Frozen,Frozen Veg,Brand A,24.74,16.01,1.8038
+SKU-0022,Synthetic Laundry Item 22,Household,Laundry,Brand B,17.58,10.41,2.3952
+SKU-0023,Synthetic Oral Care Item 23,Personal Care,Oral Care,Brand C,6.87,5.57,1.1517
+SKU-0024,Synthetic Cakes Item 24,Bakery,Cakes,Store Brand,7.78,5.94,2.8459
+SKU-0025,Synthetic Pasta & Grains Item 25,Pantry,Pasta & Grains,Brand D,22.08,16.23,2.0697
+SKU-0026,Synthetic Milk Item 26,Dairy & Eggs,Milk,Brand A,10.79,6.18,1.5389
+SKU-0027,Synthetic Coffee & Tea Item 27,Beverages,Coffee & Tea,Brand B,7.71,5.81,1.8157
+SKU-0028,Synthetic Chips Item 28,Snacks,Chips,Brand C,7.66,5.07,2.7241
+SKU-0029,Synthetic Frozen Meals Item 29,Frozen,Frozen Meals,Store Brand,10.88,8.28,2.9934
+SKU-0030,Synthetic Cleaning Item 30,Household,Cleaning,Brand D,13.46,10.71,0.4272
+SKU-0031,Synthetic Hair Care Item 31,Personal Care,Hair Care,Brand A,4.07,2.65,2.4386
+SKU-0032,Synthetic Bread Item 32,Bakery,Bread,Brand B,11.41,9.16,1.3304

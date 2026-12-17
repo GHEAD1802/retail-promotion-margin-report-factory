@@ -1,0 +1,17 @@
+promo_id,sku,category,subcategory,start_date,end_date,discount_pct,promo_type,vendor_funding_pct
+PROMO-001,SKU-0008,Bakery,Bread,2025-01-22,2025-02-04,0.3,Price Cut,0.5
+PROMO-002,SKU-0022,Household,Laundry,2025-01-22,2025-02-04,0.15,Feature,0.25
+PROMO-003,SKU-0029,Frozen,Frozen Meals,2025-01-21,2025-02-03,0.3,Feature,0.75
+PROMO-004,SKU-0018,Dairy & Eggs,Yogurt,2025-01-22,2025-01-28,0.2,Feature,0.25
+PROMO-005,SKU-0025,Pantry,Pasta & Grains,2025-01-24,2025-01-30,0.3,Price Cut,0.0
+PROMO-006,SKU-0009,Pantry,Canned Goods,2025-01-24,2025-02-06,0.1,Display + Price Cut,0.25
+PROMO-007,SKU-0028,Snacks,Chips,2025-01-31,2025-02-06,0.25,Display + Price Cut,0.25
+PROMO-008,SKU-0021,Frozen,Frozen Veg,2025-01-27,2025-02-05,0.15,Display + Price Cut,0.25
+PROMO-009,SKU-0011,Beverages,Juice,2025-01-23,2025-02-05,0.25,Display + Price Cut,0.5
+PROMO-010,SKU-0004,Snacks,Chips,2025-01-28,2025-02-06,0.1,Price Cut,0.25
+PROMO-011,SKU-0010,Dairy & Eggs,Cheese,2025-01-26,2025-02-01,0.1,Display + Price Cut,0.25
+PROMO-012,SKU-0014,Household,Paper Goods,2025-01-22,2025-02-04,0.1,Price Cut,0.0
+PROMO-013,SKU-0006,Household,Cleaning,2025-01-22,2025-01-28,0.1,Feature,0.0
+PROMO-014,SKU-0015,Personal Care,Skin Care,2025-01-22,2025-02-04,0.2,Display + Price Cut,0.75
+PROMO-015,SKU-0001,Pantry,Pasta & Grains,2025-01-29,2025-02-04,0.15,Display + Price Cut,0.75
+PROMO-016,SKU-0027,Beverages,Coffee & Tea,2025-01-28,2025-02-03,0.25,Price Cut,0.0

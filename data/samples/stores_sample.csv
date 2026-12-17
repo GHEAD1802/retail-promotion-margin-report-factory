@@ -1,0 +1,5 @@
+store_id,store_name,region,format
+STORE-01,Synthetic Store 1,North,Supercentre
+STORE-02,Synthetic Store 2,South,Neighbourhood
+STORE-03,Synthetic Store 3,East,Neighbourhood
+STORE-04,Synthetic Store 4,West,Supercentre
